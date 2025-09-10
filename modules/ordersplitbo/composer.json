@@ -1,0 +1,11 @@
+{
+    "name": "prestashop/ordersplitbo",
+    "description": "Order Split Back Office module",
+    "type": "prestashop-module",
+    "license": "AFL-3.0",
+    "autoload": {
+        "psr-4": {
+            "PrestaShop\\\\Module\\\\OrderSplitBo\\\\": "src/"
+        }
+    }
+}
